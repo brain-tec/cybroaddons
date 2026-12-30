@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 #############################################################################
 #
 #    Cybrosys Technologies Pvt. Ltd.
@@ -14,11 +13,15 @@
 #    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 #    GNU LESSER GENERAL PUBLIC LICENSE (LGPL v3) for more details.
 #
+#    You should have received a copy of the GNU LESSER GENERAL PUBLIC LICENSE
+#    (LGPL v3) along with this program.
+#    If not, see <http://www.gnu.org/licenses/>.
+#
 #############################################################################
 {
     'name': 'Minimal Backend Theme',
     'version': '20.0.1.0.0',
-    'category': 'Productivity',
+    'category': 'Theme/Backend',
     'summary': 'Calm backend theme: search menus and records, pins, app board, sidebar, dark mode, mobile and RTL',
     'description': """
 A calm, focused backend theme for Odoo 20 (plum for actions, teal for links,
@@ -86,4 +89,5 @@ See static/description/index.html for the full description.
     },
     'installable': True,
     'application': False,
+    'post_init_hook': 'post_init_hook',
 }
